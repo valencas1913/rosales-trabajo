@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Registro / Iniciar Sesión</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="card">
+    <h1>Registro / Iniciar sesión</h1>
+
+   
+    <form id="form-login" action="procesar.php" method="post" >
+      <input type="hidden" name="action" value="login">
+      <div>
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" required>
+      </div>
+      <div>
+        <label for="login-password">Contraseña</label>
+        <input id="login-password" name="password" type="password" required>
+      </div>
+      <div class="actions">
+        <button class="btn" type="submit">Entrar</button>
+      </div>
+      <p class="muted">¿No tenés cuenta? <a href="#" id="go-register">Registrate</a></p>
+    </form>
+
+    <form id="form-register" action="procesar.php" method="post" style="display:none" >
+      <input type="hidden" name="action" value="register">
+      <div>
+        <label for="reg-name">Nombre</label>
+        <input id="reg-name" name="name" type="text" required>
+      </div>
+      <div>
+        <label for="reg-email">Email</label>
+        <input id="reg-email" name="email" type="email" required>
+      </div>
+      <div>
+        <label for="reg-password">Contraseña</label>
+        <input id="reg-password" name="password" type="password" required>
+      </div>
+     
+      <div class="actions">
+        <button class="btn" type="submit">Crear cuenta</button>
+      </div>
+      <p class="muted">¿Ya tenés cuenta? <a href="#" id="go-login">Iniciá sesión</a></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
